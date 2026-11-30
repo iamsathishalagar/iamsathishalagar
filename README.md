@@ -200,7 +200,7 @@ The workflow is already configured in this repository.
 
 <br/><br/>
 
-<a href="https://pixel-labs-1710.web.app/">
+<a href="https://sathishalagar.my.canva.site/personal-portfolio">
 <img src="https://img.shields.io/badge/Pixel%20Labs-Visit%20Website-22C55E?style=for-the-badge&logo=firebase&logoColor=white" alt="Pixel Labs">
 </a>
 
