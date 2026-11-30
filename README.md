@@ -1,17 +1,4 @@
 <!-- ========================================================= -->
-<!--                    PROFILE BANNER                         -->
-<!-- ========================================================= -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3CCF4E,100:22C55E&height=220&section=header&text=Sathish%20Alagar&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=UI%2FUX%20Designer%20%7C%20Frontend%20Developer&descAlignY=58&animation=fadeIn">
-
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:86EFAC,100:3CCF4E&height=220&section=header&text=Sathish%20Alagar&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=UI%2FUX%20Designer%20%7C%20Frontend%20Developer&descAlignY=58&animation=fadeIn">
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3CCF4E,100:22C55E&height=220&section=header&text=Sathish%20Alagar&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=UI%2FUX%20Designer%20%7C%20Frontend%20Developer&descAlignY=58&animation=fadeIn" width="100%" alt="Profile Banner">
-</picture>
-
-<!-- ========================================================= -->
 <!--                       INTRODUCTION                        -->
 <!-- ========================================================= -->
 
